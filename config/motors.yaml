@@ -1,0 +1,64 @@
+/motor_driver:
+  ros__parameters:
+    motors:
+      "0":
+        name: "left_wheel"
+        sub_id: 0
+        type: "rs485_joint"
+      "1":
+        name: "right_wheel"
+        sub_id: 0
+        type: "rs485_joint"
+      "2":
+        name: "left_lifter"
+        can_id: 0
+        sub_id: 1
+        type: "can_standalone_motor"
+      "3":
+        name: "left_joint1"
+        can_id: 1
+        sub_id: 1
+        type: "can_motor"
+      "4":
+        name: "left_joint2"
+        can_id: 1
+        sub_id: 2
+        type: "can_motor"
+      "5":
+        name: "left_joint3"
+        can_id: 1
+        sub_id: 3
+        type: "can_motor"
+      "6":
+        name: "right_lifter"
+        can_id: 0
+        sub_id: 2
+        type: "can_standalone_motor"
+      "7":
+        name: "right_joint1"
+        can_id: 1
+        sub_id: 4
+        type: "can_motor"
+      "8":
+        name: "right_joint2"
+        can_id: 1
+        sub_id: 5
+        type: "can_motor"
+      "9":
+        name: "right_joint3"
+        can_id: 1
+        sub_id: 6
+        type: "can_motor"
+      "10":
+        name: "left_end_duster"
+        control_pin: 2
+        # magnet_pin: 27
+        type: "pwm_motor"
+      "11":
+        name: "left_end_catcher"
+        control_pin: 2
+        type: "pwm_motor"
+      "12":
+        name: "right_end"
+        control_pin: 22
+        type: "can_standalone_motor"
